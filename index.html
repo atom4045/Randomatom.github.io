@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Да или нет</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      margin-top: 100px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    h2 {
+      margin-top: 30px;
+      font-size: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Да или нет</h1>
+<button onclick="randomAnswer()">Рандом</button>
+<h2 id="result"></h2>
+
+<script>
+  function randomAnswer() {
+    let random = Math.random();
+
+    if (random < 0.5) {
+      document.getElementById("result").innerText = "ДА";
+    } else {
+      document.getElementById("result").innerText = "НЕТ";
+    }
+  }
+</script>
+
+</body>
+</html>
